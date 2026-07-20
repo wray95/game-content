@@ -1,0 +1,6 @@
+{
+  "name": "Chakra",
+  "description": "A real Sinhala horoscope calculation and predictive Vedic astrology application featuring South Indian Rasi charts, Vimshottari Dasha details, and full transits/yogas insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
